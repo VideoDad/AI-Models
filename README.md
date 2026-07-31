@@ -7,14 +7,16 @@ Detects logos of various delivery services<br/>
 labels: *amazon, fedex, ups, usps, uhaul, dhl*<br/>
 
 ### Available models
-| Model | Module | CodeProject.AI Location |
-| --- | --- | --- |
-| delivery.pt | YOLOv5 6.2 | ObjectDetectionsYOLOv5-6.2\custom-models |
-| delivery.onnx | YOLOv5 NET | ObjectDetectionYOLOv5Net\custom-models |
-| delivery.pt | YOLOv8 | ObjectDetectionYOLOv8\custom-models |
-| delivery.onnx | YOLOv8 NET | _not implemented in CPAI_ |
-| delivery.pt | YOLO11 | _not yet implemented in CPAI_ |
-| delivery.onnx | YOLO11 NET | _not yet implemented in CPAI_ |
+| Model | Module | CodeProject.AI Location | Works with Blue Iris built-in AI |
+| --- | --- | --- | --- |
+| delivery.pt | YOLOv5 6.2 | ObjectDetectionsYOLOv5-6.2\custom-models | |
+| delivery.onnx | YOLOv5 ONNX | ObjectDetectionYOLOv5Net\custom-models | |
+| delivery.pt | YOLOv8 | ObjectDetectionYOLOv8\custom-models | |
+| delivery.onnx | YOLOv8 ONNX | | Yes |
+| delivery.pt | YOLO11 | | |
+| delivery.onnx | YOLO11 ONNX | | Yes |
+| delivery.pt | YOLO26 | | |
+| delivery.onnx | YOLO26 ONNX | | Yes |
 
 ### Instructions for use with CodeProject.AI
 Go to the CodeProject.AI Server Dashboard (localhost:32168) and click on InstallModules. Make sure the YOLO module that you want to use is installed. 
